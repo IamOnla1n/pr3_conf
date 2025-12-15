@@ -1,0 +1,5 @@
+program:
+  - op: LOAD_MEM
+    A: 176
+    B: 454
+    C: 13

@@ -1,0 +1,5 @@
+program:
+  - op: LOAD_CONST
+    A: 120
+    B: 52
+    C: 392

@@ -1,0 +1,5 @@
+program:
+  - op: STORE_MEM
+    A: 186
+    B: 432
+    C: 634

@@ -1,0 +1,5 @@
+program:
+  - op: SGN
+    A: 130
+    B: 249
+    C: 749
